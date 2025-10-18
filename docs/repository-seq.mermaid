@@ -1,0 +1,108 @@
+sequenceDiagram
+    participant Main
+    participant UserRepository as UserRepository Interface
+    participant SerializedRepo as SerializedFileUserRepository
+    participant JsonRepo as JsonFileUserRepository
+    participant DatabaseRepo as DatabaseUserRepository
+    participant User as User Entity
+    participant FileSystem as File System
+    participant Database as H2 Database
+
+    Note over Main: Repository Pattern Demonstration
+
+    %% Serialized File Repository Demo
+    Main->>SerializedRepo: new SerializedFileUserRepository()
+    SerializedRepo->>FileSystem: loadData() - read users.ser
+    FileSystem-->>SerializedRepo: Map<Long, User> (or empty)
+
+    Main->>User: new User("john_doe", "john@example.com", "John", "Doe")
+    Main->>SerializedRepo: save(user)
+    SerializedRepo->>SerializedRepo: assign ID
+    SerializedRepo->>SerializedRepo: store in Map
+    SerializedRepo->>FileSystem: saveData() - write users.ser
+    SerializedRepo-->>Main: User with ID
+
+    Main->>SerializedRepo: findById(id)
+    SerializedRepo->>SerializedRepo: lookup in Map
+    SerializedRepo-->>Main: Optional<User>
+
+    Main->>SerializedRepo: findByFirstName("John")
+    SerializedRepo->>SerializedRepo: filter Map by firstName
+    SerializedRepo-->>Main: List<User>
+
+    Main->>SerializedRepo: update(user)
+    SerializedRepo->>SerializedRepo: update in Map
+    SerializedRepo->>FileSystem: saveData() - write users.ser
+    SerializedRepo-->>Main: updated User
+
+    %% JSON File Repository Demo
+    Main->>JsonRepo: new JsonFileUserRepository()
+    JsonRepo->>FileSystem: loadData() - read users.json
+    FileSystem-->>JsonRepo: List<User> (or empty)
+
+    Main->>User: new User("alice_wonder", "alice@example.com", "Alice", "Wonder")
+    Main->>JsonRepo: save(user)
+    JsonRepo->>JsonRepo: assign ID
+    JsonRepo->>JsonRepo: store in Map
+    JsonRepo->>FileSystem: saveData() - write users.json
+    JsonRepo-->>Main: User with ID
+
+    Main->>JsonRepo: findByEmail(email)
+    JsonRepo->>JsonRepo: search in Map
+    JsonRepo-->>Main: Optional<User>
+
+    Main->>JsonRepo: findByLastName("Wonder")
+    JsonRepo->>JsonRepo: filter Map by lastName
+    JsonRepo-->>Main: List<User>
+
+    Main->>JsonRepo: deleteByUsername(username)
+    JsonRepo->>JsonRepo: remove from Map
+    JsonRepo->>FileSystem: saveData() - write users.json
+    JsonRepo-->>Main: boolean result
+
+    %% Database Repository Demo
+    Main->>DatabaseRepo: new DatabaseUserRepository()
+    DatabaseRepo->>Database: CREATE TABLE users
+    Database-->>DatabaseRepo: table created
+
+    Main->>User: new User("charlie_brown", "charlie@example.com", "Charlie", "Brown")
+    Main->>DatabaseRepo: save(user)
+    DatabaseRepo->>Database: INSERT INTO users
+    Database-->>DatabaseRepo: generated ID
+    DatabaseRepo-->>Main: User with ID
+
+    Main->>DatabaseRepo: findById(id)
+    DatabaseRepo->>Database: SELECT * FROM users WHERE id = ?
+    Database-->>DatabaseRepo: ResultSet
+    DatabaseRepo->>DatabaseRepo: mapResultSetToUser()
+    DatabaseRepo-->>Main: Optional<User>
+
+    Main->>DatabaseRepo: findByFirstName("Charlie")
+    DatabaseRepo->>Database: SELECT * FROM users WHERE first_name = ?
+    Database-->>DatabaseRepo: ResultSet
+    DatabaseRepo->>DatabaseRepo: mapResultSetToUser() for each row
+    DatabaseRepo-->>Main: List<User>
+
+    Main->>DatabaseRepo: findByCreatedAtAfter(date)
+    DatabaseRepo->>Database: SELECT * FROM users WHERE created_at > ?
+    Database-->>DatabaseRepo: ResultSet
+    DatabaseRepo->>DatabaseRepo: mapResultSetToUser() for each row
+    DatabaseRepo-->>Main: List<User>
+
+    Main->>DatabaseRepo: update(user)
+    DatabaseRepo->>Database: UPDATE users SET ...
+    Database-->>DatabaseRepo: affected rows
+    DatabaseRepo-->>Main: updated User
+
+    Main->>DatabaseRepo: findAll()
+    DatabaseRepo->>Database: SELECT * FROM users ORDER BY id
+    Database-->>DatabaseRepo: ResultSet
+    DatabaseRepo->>DatabaseRepo: mapResultSetToUser() for each row
+    DatabaseRepo-->>Main: List<User>
+
+    Main->>DatabaseRepo: deleteById(id)
+    DatabaseRepo->>Database: DELETE FROM users WHERE id = ?
+    Database-->>DatabaseRepo: affected rows
+    DatabaseRepo-->>Main: boolean result
+
+    Note over Main: All Repository implementations provide<br/>the same interface but use<br/>different persistence mechanisms.<br/>Repository pattern offers higher-level<br/>abstraction than DAO pattern.

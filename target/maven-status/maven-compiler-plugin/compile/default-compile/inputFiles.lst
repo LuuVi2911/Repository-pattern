@@ -1,0 +1,6 @@
+/Users/luuvi/code/swdesgin/6-additional-patterns-bonus-LuuVi2911/src/main/java/fi/sade25/daotask/Main.java
+/Users/luuvi/code/swdesgin/6-additional-patterns-bonus-LuuVi2911/src/main/java/fi/sade25/daotask/model/User.java
+/Users/luuvi/code/swdesgin/6-additional-patterns-bonus-LuuVi2911/src/main/java/fi/sade25/daotask/repository/UserRepository.java
+/Users/luuvi/code/swdesgin/6-additional-patterns-bonus-LuuVi2911/src/main/java/fi/sade25/daotask/repository/impl/DatabaseUserRepository.java
+/Users/luuvi/code/swdesgin/6-additional-patterns-bonus-LuuVi2911/src/main/java/fi/sade25/daotask/repository/impl/JsonFileUserRepository.java
+/Users/luuvi/code/swdesgin/6-additional-patterns-bonus-LuuVi2911/src/main/java/fi/sade25/daotask/repository/impl/SerializedFileUserRepository.java

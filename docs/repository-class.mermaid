@@ -1,0 +1,143 @@
+classDiagram
+    class User {
+        -Long id
+        -String username
+        -String email
+        -String firstName
+        -String lastName
+        -LocalDateTime createdAt
+        -LocalDateTime updatedAt
+        +User()
+        +User(username, email, firstName, lastName)
+        +User(id, username, email, firstName, lastName)
+        +getId() Long
+        +setId(id) void
+        +getUsername() String
+        +setUsername(username) void
+        +getEmail() String
+        +setEmail(email) void
+        +getFirstName() String
+        +setFirstName(firstName) void
+        +getLastName() String
+        +setLastName(lastName) void
+        +getCreatedAt() LocalDateTime
+        +setCreatedAt(createdAt) void
+        +getUpdatedAt() LocalDateTime
+        +setUpdatedAt(updatedAt) void
+        +equals(o) boolean
+        +hashCode() int
+        +toString() String
+    }
+
+    class UserRepository {
+        <<interface>>
+        +save(user) User
+        +findById(id) Optional~User~
+        +findByUsername(username) Optional~User~
+        +findByEmail(email) Optional~User~
+        +findAll() List~User~
+        +update(user) User
+        +deleteById(id) boolean
+        +deleteByUsername(username) boolean
+        +existsById(id) boolean
+        +count() long
+        +findByFirstName(firstName) List~User~
+        +findByLastName(lastName) List~User~
+        +findByCreatedAtAfter(date) List~User~
+    }
+
+    class SerializedFileUserRepository {
+        -Map~Long, User~ users
+        -AtomicLong nextId
+        -Logger logger
+        +SerializedFileUserRepository()
+        +save(user) User
+        +findById(id) Optional~User~
+        +findByUsername(username) Optional~User~
+        +findByEmail(email) Optional~User~
+        +findAll() List~User~
+        +update(user) User
+        +deleteById(id) boolean
+        +deleteByUsername(username) boolean
+        +existsById(id) boolean
+        +count() long
+        +findByFirstName(firstName) List~User~
+        +findByLastName(lastName) List~User~
+        +findByCreatedAtAfter(date) List~User~
+        -loadData() void
+        -saveData() void
+    }
+
+    class JsonFileUserRepository {
+        -Map~Long, User~ users
+        -AtomicLong nextId
+        -Logger logger
+        -ObjectMapper objectMapper
+        +JsonFileUserRepository()
+        +save(user) User
+        +findById(id) Optional~User~
+        +findByUsername(username) Optional~User~
+        +findByEmail(email) Optional~User~
+        +findAll() List~User~
+        +update(user) User
+        +deleteById(id) boolean
+        +deleteByUsername(username) boolean
+        +existsById(id) boolean
+        +count() long
+        +findByFirstName(firstName) List~User~
+        +findByLastName(lastName) List~User~
+        +findByCreatedAtAfter(date) List~User~
+        -loadData() void
+        -saveData() void
+    }
+
+    class DatabaseUserRepository {
+        -Logger logger
+        +DatabaseUserRepository()
+        +save(user) User
+        +findById(id) Optional~User~
+        +findByUsername(username) Optional~User~
+        +findByEmail(email) Optional~User~
+        +findAll() List~User~
+        +update(user) User
+        +deleteById(id) boolean
+        +deleteByUsername(username) boolean
+        +existsById(id) boolean
+        +count() long
+        +findByFirstName(firstName) List~User~
+        +findByLastName(lastName) List~User~
+        +findByCreatedAtAfter(date) List~User~
+        -initializeDatabase() void
+        -mapResultSetToUser(rs) User
+    }
+
+    class Main {
+        -Logger logger
+        +main(args) void
+        -demonstrateSerializedFileRepository() void
+        -demonstrateJsonFileRepository() void
+        -demonstrateDatabaseRepository() void
+    }
+
+    UserRepository <|.. SerializedFileUserRepository : implements
+    UserRepository <|.. JsonFileUserRepository : implements
+    UserRepository <|.. DatabaseUserRepository : implements
+
+    Main --> UserRepository : uses
+    Main --> User : creates
+
+    SerializedFileUserRepository --> User : manages
+    JsonFileUserRepository --> User : manages
+    DatabaseUserRepository --> User : manages
+
+    note for User "Entity class representing<br/>a user in the system.<br/>Implements Serializable<br/>for file storage."
+
+    note for UserRepository "Repository interface defining<br/>the contract for user data<br/>persistence operations.<br/>Provides higher-level abstraction<br/>than DAO pattern."
+
+    note for SerializedFileUserRepository "Stores user data in<br/>serialized Java objects<br/>using ObjectOutputStream."
+
+    note for JsonFileUserRepository "Stores user data in<br/>JSON format using<br/>Jackson ObjectMapper."
+
+    note for DatabaseUserRepository "Stores user data in<br/>H2 in-memory database<br/>using JDBC."
+
+    note for Main "Demonstrates all three<br/>Repository implementations<br/>with sample operations."

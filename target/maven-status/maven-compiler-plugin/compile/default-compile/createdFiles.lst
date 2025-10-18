@@ -1,0 +1,6 @@
+fi/sade25/daotask/repository/impl/SerializedFileUserRepository.class
+fi/sade25/daotask/repository/UserRepository.class
+fi/sade25/daotask/repository/impl/JsonFileUserRepository.class
+fi/sade25/daotask/repository/impl/DatabaseUserRepository.class
+fi/sade25/daotask/model/User.class
+fi/sade25/daotask/repository/impl/JsonFileUserRepository$1.class

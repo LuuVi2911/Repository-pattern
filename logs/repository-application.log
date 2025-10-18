@@ -1,0 +1,182 @@
+2025-10-18 14:52:40.583 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Data file not found, starting with empty repository
+2025-10-18 14:52:40.641 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - JSON file not found, starting with empty repository
+2025-10-18 14:52:40.746 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Database table initialized successfully
+2025-10-18 14:52:40.749 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Saved 1 users to serialized file
+2025-10-18 14:52:40.750 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Saved user: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.747530, updatedAt=2025-10-18T14:52:40.747533}
+2025-10-18 14:52:40.752 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found user by ID 1: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.747530, updatedAt=2025-10-18T14:52:40.747533}
+2025-10-18 14:52:40.752 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found user by username test_user: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.747530, updatedAt=2025-10-18T14:52:40.747533}
+2025-10-18 14:52:40.753 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found user by email test@example.com: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.747530, updatedAt=2025-10-18T14:52:40.747533}
+2025-10-18 14:52:40.753 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - User with ID 1 exists: true
+2025-10-18 14:52:40.753 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - User with ID 999 exists: false
+2025-10-18 14:52:40.753 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Total user count: 1
+2025-10-18 14:52:40.753 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found 1 users
+2025-10-18 14:52:40.753 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Saved 1 users to serialized file
+2025-10-18 14:52:40.753 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Updated user: User{id=1, username='test_user', email='updated@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.747530, updatedAt=2025-10-18T14:52:40.753427}
+2025-10-18 14:52:40.754 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found 1 users with first name: Test
+2025-10-18 14:52:40.754 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found 1 users with last name: User
+2025-10-18 14:52:40.754 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Saved 0 users to serialized file
+2025-10-18 14:52:40.754 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Deleted user with ID: 1
+2025-10-18 14:52:40.754 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Total user count: 0
+2025-10-18 14:52:40.754 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Saved 1 users to serialized file
+2025-10-18 14:52:40.754 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Saved user: User{id=2, username='delete_user', email='delete@example.com', firstName='Delete', lastName='User', createdAt=2025-10-18T14:52:40.754583, updatedAt=2025-10-18T14:52:40.754586}
+2025-10-18 14:52:40.754 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Total user count: 1
+2025-10-18 14:52:40.754 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found user by username delete_user: User{id=2, username='delete_user', email='delete@example.com', firstName='Delete', lastName='User', createdAt=2025-10-18T14:52:40.754583, updatedAt=2025-10-18T14:52:40.754586}
+2025-10-18 14:52:40.755 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Saved 0 users to serialized file
+2025-10-18 14:52:40.755 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Deleted user with ID: 2
+2025-10-18 14:52:40.755 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Total user count: 0
+2025-10-18 14:52:40.760 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Loaded 0 users from serialized file
+2025-10-18 14:52:40.760 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - JSON file not found, starting with empty repository
+2025-10-18 14:52:40.761 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Database table initialized successfully
+2025-10-18 14:52:40.779 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Saved 1 users to JSON file
+2025-10-18 14:52:40.779 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Saved user: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.762091, updatedAt=2025-10-18T14:52:40.762097}
+2025-10-18 14:52:40.779 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found user by ID 1: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.762091, updatedAt=2025-10-18T14:52:40.762097}
+2025-10-18 14:52:40.779 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found user by username test_user: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.762091, updatedAt=2025-10-18T14:52:40.762097}
+2025-10-18 14:52:40.780 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found user by email test@example.com: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.762091, updatedAt=2025-10-18T14:52:40.762097}
+2025-10-18 14:52:40.780 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - User with ID 1 exists: true
+2025-10-18 14:52:40.780 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - User with ID 999 exists: false
+2025-10-18 14:52:40.780 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Total user count: 1
+2025-10-18 14:52:40.780 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found 1 users
+2025-10-18 14:52:40.780 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Saved 1 users to JSON file
+2025-10-18 14:52:40.780 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Updated user: User{id=1, username='test_user', email='updated@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.762091, updatedAt=2025-10-18T14:52:40.780350}
+2025-10-18 14:52:40.780 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found 1 users with first name: Test
+2025-10-18 14:52:40.780 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found 1 users with last name: User
+2025-10-18 14:52:40.781 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Saved 0 users to JSON file
+2025-10-18 14:52:40.781 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Deleted user with ID: 1
+2025-10-18 14:52:40.781 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Total user count: 0
+2025-10-18 14:52:40.781 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Saved 1 users to JSON file
+2025-10-18 14:52:40.781 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Saved user: User{id=2, username='delete_user', email='delete@example.com', firstName='Delete', lastName='User', createdAt=2025-10-18T14:52:40.781292, updatedAt=2025-10-18T14:52:40.781294}
+2025-10-18 14:52:40.781 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Total user count: 1
+2025-10-18 14:52:40.781 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found user by username delete_user: User{id=2, username='delete_user', email='delete@example.com', firstName='Delete', lastName='User', createdAt=2025-10-18T14:52:40.781292, updatedAt=2025-10-18T14:52:40.781294}
+2025-10-18 14:52:40.781 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Saved 0 users to JSON file
+2025-10-18 14:52:40.781 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Deleted user with ID: 2
+2025-10-18 14:52:40.781 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Total user count: 0
+2025-10-18 14:52:40.782 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Loaded 0 users from serialized file
+2025-10-18 14:52:40.794 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Loaded 0 users from JSON file
+2025-10-18 14:52:40.795 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Database table initialized successfully
+2025-10-18 14:52:40.799 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Saved user: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.796602, updatedAt=2025-10-18T14:52:40.796608}
+2025-10-18 14:52:40.803 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found user by ID 1: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.796602, updatedAt=2025-10-18T14:52:40.796608}
+2025-10-18 14:52:40.803 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found user by username test_user: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.796602, updatedAt=2025-10-18T14:52:40.796608}
+2025-10-18 14:52:40.804 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found user by email test@example.com: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.796602, updatedAt=2025-10-18T14:52:40.796608}
+2025-10-18 14:52:40.806 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - User with ID 1 exists: true
+2025-10-18 14:52:40.807 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - User with ID 999 exists: false
+2025-10-18 14:52:40.807 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Total user count: 1
+2025-10-18 14:52:40.808 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found 1 users
+2025-10-18 14:52:40.809 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Saved user: User{id=1, username='test_user', email='updated@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:52:40.796602, updatedAt=2025-10-18T14:52:40.809277}
+2025-10-18 14:52:40.810 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found 1 users with first name: Test
+2025-10-18 14:52:40.810 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found 1 users with last name: User
+2025-10-18 14:52:40.811 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Deleted user with ID: 1
+2025-10-18 14:52:40.811 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Total user count: 0
+2025-10-18 14:52:40.814 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Saved user: User{id=2, username='delete_user', email='delete@example.com', firstName='Delete', lastName='User', createdAt=2025-10-18T14:52:40.813843, updatedAt=2025-10-18T14:52:40.813848}
+2025-10-18 14:52:40.814 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Total user count: 1
+2025-10-18 14:52:40.815 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Deleted user with username: delete_user
+2025-10-18 14:52:40.815 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Total user count: 0
+2025-10-18 14:52:40.817 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Loaded 0 users from serialized file
+2025-10-18 14:52:40.819 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Loaded 0 users from JSON file
+2025-10-18 14:52:40.819 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Database table initialized successfully
+2025-10-18 14:52:40.819 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Saved 1 users to serialized file
+2025-10-18 14:52:40.820 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Saved user: User{id=1, username='consistency_user', email='consistency@example.com', firstName='Consistency', lastName='Test', createdAt=2025-10-18T14:52:40.819714, updatedAt=2025-10-18T14:52:40.819716}
+2025-10-18 14:52:40.820 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Saved 1 users to JSON file
+2025-10-18 14:52:40.820 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Saved user: User{id=1, username='consistency_user', email='consistency@example.com', firstName='Consistency', lastName='Test', createdAt=2025-10-18T14:52:40.819714, updatedAt=2025-10-18T14:52:40.820121}
+2025-10-18 14:52:40.821 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Saved user: User{id=1, username='consistency_user', email='consistency@example.com', firstName='Consistency', lastName='Test', createdAt=2025-10-18T14:52:40.819714, updatedAt=2025-10-18T14:52:40.821285}
+2025-10-18 14:52:40.821 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found user by username consistency_user: User{id=1, username='consistency_user', email='consistency@example.com', firstName='Consistency', lastName='Test', createdAt=2025-10-18T14:52:40.819714, updatedAt=2025-10-18T14:52:40.821285}
+2025-10-18 14:52:40.821 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found user by username consistency_user: User{id=1, username='consistency_user', email='consistency@example.com', firstName='Consistency', lastName='Test', createdAt=2025-10-18T14:52:40.819714, updatedAt=2025-10-18T14:52:40.821285}
+2025-10-18 14:52:40.821 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - User with username consistency_user not found
+2025-10-18 14:53:07.883 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Loaded 1 users from serialized file
+2025-10-18 14:53:07.997 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Loaded 1 users from JSON file
+2025-10-18 14:53:08.096 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Database table initialized successfully
+2025-10-18 14:53:08.098 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Saved 2 users to serialized file
+2025-10-18 14:53:08.098 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Saved user: User{id=2, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:53:08.096568, updatedAt=2025-10-18T14:53:08.096571}
+2025-10-18 14:53:08.100 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found user by ID 2: User{id=2, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:53:08.096568, updatedAt=2025-10-18T14:53:08.096571}
+2025-10-18 14:53:08.101 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found user by username test_user: User{id=2, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:53:08.096568, updatedAt=2025-10-18T14:53:08.096571}
+2025-10-18 14:53:08.101 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found user by email test@example.com: User{id=2, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:53:08.096568, updatedAt=2025-10-18T14:53:08.096571}
+2025-10-18 14:53:08.101 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - User with ID 2 exists: true
+2025-10-18 14:53:08.101 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - User with ID 999 exists: false
+2025-10-18 14:53:08.101 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Total user count: 2
+2025-10-18 14:53:08.104 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Loaded 2 users from serialized file
+2025-10-18 14:53:08.106 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Loaded 1 users from JSON file
+2025-10-18 14:53:08.106 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Database table initialized successfully
+2025-10-18 14:53:08.115 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Saved 2 users to JSON file
+2025-10-18 14:53:08.115 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Saved user: User{id=2, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:53:08.107132, updatedAt=2025-10-18T14:53:08.107134}
+2025-10-18 14:53:08.115 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found user by ID 2: User{id=2, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:53:08.107132, updatedAt=2025-10-18T14:53:08.107134}
+2025-10-18 14:53:08.115 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found user by username test_user: User{id=2, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:53:08.107132, updatedAt=2025-10-18T14:53:08.107134}
+2025-10-18 14:53:08.115 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found user by email test@example.com: User{id=2, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:53:08.107132, updatedAt=2025-10-18T14:53:08.107134}
+2025-10-18 14:53:08.115 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - User with ID 2 exists: true
+2025-10-18 14:53:08.116 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - User with ID 999 exists: false
+2025-10-18 14:53:08.116 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Total user count: 2
+2025-10-18 14:53:08.118 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Loaded 2 users from serialized file
+2025-10-18 14:53:08.120 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Loaded 2 users from JSON file
+2025-10-18 14:53:08.120 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Database table initialized successfully
+2025-10-18 14:53:08.126 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Saved user: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:53:08.122627, updatedAt=2025-10-18T14:53:08.122634}
+2025-10-18 14:53:08.130 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found user by ID 1: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:53:08.122627, updatedAt=2025-10-18T14:53:08.122634}
+2025-10-18 14:53:08.131 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found user by username test_user: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:53:08.122627, updatedAt=2025-10-18T14:53:08.122634}
+2025-10-18 14:53:08.132 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found user by email test@example.com: User{id=1, username='test_user', email='test@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:53:08.122627, updatedAt=2025-10-18T14:53:08.122634}
+2025-10-18 14:53:08.133 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - User with ID 1 exists: true
+2025-10-18 14:53:08.134 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - User with ID 999 exists: false
+2025-10-18 14:53:08.134 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Total user count: 1
+2025-10-18 14:53:08.135 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found 1 users
+2025-10-18 14:53:08.136 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Saved user: User{id=1, username='test_user', email='updated@example.com', firstName='Test', lastName='User', createdAt=2025-10-18T14:53:08.122627, updatedAt=2025-10-18T14:53:08.136077}
+2025-10-18 14:53:08.136 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found 1 users with first name: Test
+2025-10-18 14:53:08.137 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found 1 users with last name: User
+2025-10-18 14:53:08.137 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Deleted user with ID: 1
+2025-10-18 14:53:08.138 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Total user count: 0
+2025-10-18 14:53:08.138 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Saved user: User{id=2, username='delete_user', email='delete@example.com', firstName='Delete', lastName='User', createdAt=2025-10-18T14:53:08.138524, updatedAt=2025-10-18T14:53:08.138528}
+2025-10-18 14:53:08.139 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Total user count: 1
+2025-10-18 14:53:08.139 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Deleted user with username: delete_user
+2025-10-18 14:53:08.139 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - Total user count: 0
+2025-10-18 14:53:08.141 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Loaded 2 users from serialized file
+2025-10-18 14:53:08.143 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Loaded 2 users from JSON file
+2025-10-18 14:53:08.143 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Database table initialized successfully
+2025-10-18 14:53:08.144 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Loaded 2 users from serialized file
+2025-10-18 14:53:08.145 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Loaded 2 users from JSON file
+2025-10-18 14:53:08.146 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Database table initialized successfully
+2025-10-18 14:53:08.146 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Saved 3 users to serialized file
+2025-10-18 14:53:08.146 [main] INFO  f.s.d.r.i.SerializedFileUserRepository - Saved user: User{id=3, username='consistency_user', email='consistency@example.com', firstName='Consistency', lastName='Test', createdAt=2025-10-18T14:53:08.146403, updatedAt=2025-10-18T14:53:08.146407}
+2025-10-18 14:53:08.147 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Saved 3 users to JSON file
+2025-10-18 14:53:08.148 [main] INFO  f.s.d.r.impl.JsonFileUserRepository - Saved user: User{id=3, username='consistency_user', email='consistency@example.com', firstName='Consistency', lastName='Test', createdAt=2025-10-18T14:53:08.146403, updatedAt=2025-10-18T14:53:08.146971}
+2025-10-18 14:53:08.148 [main] INFO  f.s.d.r.impl.DatabaseUserRepository - Saved user: User{id=3, username='consistency_user', email='consistency@example.com', firstName='Consistency', lastName='Test', createdAt=2025-10-18T14:53:08.146403, updatedAt=2025-10-18T14:53:08.148413}
+2025-10-18 14:53:08.148 [main] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found user by username consistency_user: User{id=1, username='consistency_user', email='consistency@example.com', firstName='Consistency', lastName='Test', createdAt=2025-10-18T14:52:40.819714, updatedAt=2025-10-18T14:52:40.819716}
+2025-10-18 14:53:08.148 [main] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found user by username consistency_user: User{id=1, username='consistency_user', email='consistency@example.com', firstName='Consistency', lastName='Test', createdAt=2025-10-18T14:52:40.819714, updatedAt=2025-10-18T14:52:40.820121}
+2025-10-18 14:53:08.149 [main] DEBUG f.s.d.r.impl.DatabaseUserRepository - User with username consistency_user not found
+2025-10-18 14:53:30.956 [fi.sade25.daotask.Main.main()] INFO  fi.sade25.daotask.Main - Starting Repository Pattern Demonstration
+2025-10-18 14:53:30.958 [fi.sade25.daotask.Main.main()] INFO  fi.sade25.daotask.Main - Starting SerializedFileUserRepository demonstration
+2025-10-18 14:53:30.960 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.i.SerializedFileUserRepository - Data file not found, starting with empty repository
+2025-10-18 14:53:30.963 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.i.SerializedFileUserRepository - Saved 1 users to serialized file
+2025-10-18 14:53:30.964 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.i.SerializedFileUserRepository - Saved user: User{id=1, username='john_doe', email='john@example.com', firstName='John', lastName='Doe', createdAt=2025-10-18T14:53:30.960539, updatedAt=2025-10-18T14:53:30.960545}
+2025-10-18 14:53:30.965 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.i.SerializedFileUserRepository - Saved 2 users to serialized file
+2025-10-18 14:53:30.965 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.i.SerializedFileUserRepository - Saved user: User{id=2, username='jane_smith', email='jane@example.com', firstName='Jane', lastName='Smith', createdAt=2025-10-18T14:53:30.964942, updatedAt=2025-10-18T14:53:30.964947}
+2025-10-18 14:53:30.965 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found user by ID 1: User{id=1, username='john_doe', email='john@example.com', firstName='John', lastName='Doe', createdAt=2025-10-18T14:53:30.960539, updatedAt=2025-10-18T14:53:30.960545}
+2025-10-18 14:53:30.965 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found user by username jane_smith: User{id=2, username='jane_smith', email='jane@example.com', firstName='Jane', lastName='Smith', createdAt=2025-10-18T14:53:30.964942, updatedAt=2025-10-18T14:53:30.964947}
+2025-10-18 14:53:30.966 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.i.SerializedFileUserRepository - Saved 2 users to serialized file
+2025-10-18 14:53:30.966 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.i.SerializedFileUserRepository - Updated user: User{id=1, username='john_doe', email='john.doe.updated@example.com', firstName='John', lastName='Doe', createdAt=2025-10-18T14:53:30.960539, updatedAt=2025-10-18T14:53:30.965903}
+2025-10-18 14:53:30.966 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.i.SerializedFileUserRepository - Total user count: 2
+2025-10-18 14:53:30.966 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found 2 users
+2025-10-18 14:53:30.967 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.i.SerializedFileUserRepository - Found 1 users with first name: John
+2025-10-18 14:53:30.967 [fi.sade25.daotask.Main.main()] INFO  fi.sade25.daotask.Main - SerializedFileUserRepository demonstration completed
+2025-10-18 14:53:30.967 [fi.sade25.daotask.Main.main()] INFO  fi.sade25.daotask.Main - Starting JsonFileUserRepository demonstration
+2025-10-18 14:53:31.037 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.impl.JsonFileUserRepository - JSON file not found, starting with empty repository
+2025-10-18 14:53:31.058 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.impl.JsonFileUserRepository - Saved 1 users to JSON file
+2025-10-18 14:53:31.058 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.impl.JsonFileUserRepository - Saved user: User{id=1, username='alice_wonder', email='alice@example.com', firstName='Alice', lastName='Wonder', createdAt=2025-10-18T14:53:31.037857, updatedAt=2025-10-18T14:53:31.037859}
+2025-10-18 14:53:31.059 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.impl.JsonFileUserRepository - Saved 2 users to JSON file
+2025-10-18 14:53:31.059 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.impl.JsonFileUserRepository - Saved user: User{id=2, username='bob_builder', email='bob@example.com', firstName='Bob', lastName='Builder', createdAt=2025-10-18T14:53:31.059004, updatedAt=2025-10-18T14:53:31.059010}
+2025-10-18 14:53:31.060 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found user by email bob@example.com: User{id=2, username='bob_builder', email='bob@example.com', firstName='Bob', lastName='Builder', createdAt=2025-10-18T14:53:31.059004, updatedAt=2025-10-18T14:53:31.059010}
+2025-10-18 14:53:31.060 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.impl.JsonFileUserRepository - User with ID 1 exists: true
+2025-10-18 14:53:31.060 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found user by username alice_wonder: User{id=1, username='alice_wonder', email='alice@example.com', firstName='Alice', lastName='Wonder', createdAt=2025-10-18T14:53:31.037857, updatedAt=2025-10-18T14:53:31.037859}
+2025-10-18 14:53:31.060 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.impl.JsonFileUserRepository - Saved 1 users to JSON file
+2025-10-18 14:53:31.060 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.impl.JsonFileUserRepository - Deleted user with ID: 1
+2025-10-18 14:53:31.060 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.impl.JsonFileUserRepository - Total user count: 1
+2025-10-18 14:53:31.061 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.impl.JsonFileUserRepository - Found 1 users with last name: Builder
+2025-10-18 14:53:31.061 [fi.sade25.daotask.Main.main()] INFO  fi.sade25.daotask.Main - JsonFileUserRepository demonstration completed
+2025-10-18 14:53:31.061 [fi.sade25.daotask.Main.main()] INFO  fi.sade25.daotask.Main - Starting DatabaseUserRepository demonstration
+2025-10-18 14:53:31.154 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.impl.DatabaseUserRepository - Database table initialized successfully
+2025-10-18 14:53:31.158 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.impl.DatabaseUserRepository - Saved user: User{id=1, username='charlie_brown', email='charlie@example.com', firstName='Charlie', lastName='Brown', createdAt=2025-10-18T14:53:31.155847, updatedAt=2025-10-18T14:53:31.155854}
+2025-10-18 14:53:31.159 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.impl.DatabaseUserRepository - Saved user: User{id=2, username='diana_prince', email='diana@example.com', firstName='Diana', lastName='Prince', createdAt=2025-10-18T14:53:31.159528, updatedAt=2025-10-18T14:53:31.159534}
+2025-10-18 14:53:31.160 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.impl.DatabaseUserRepository - Saved user: User{id=3, username='eve_adam', email='eve@example.com', firstName='Eve', lastName='Adam', createdAt=2025-10-18T14:53:31.160179, updatedAt=2025-10-18T14:53:31.160184}
+2025-10-18 14:53:31.164 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found user by ID 2: User{id=2, username='diana_prince', email='diana@example.com', firstName='Diana', lastName='Prince', createdAt=2025-10-18T14:53:31.159528, updatedAt=2025-10-18T14:53:31.159534}
+2025-10-18 14:53:31.166 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.impl.DatabaseUserRepository - Saved user: User{id=3, username='eve_adam', email='eve@example.com', firstName='Evelyn', lastName='Adams', createdAt=2025-10-18T14:53:31.160179, updatedAt=2025-10-18T14:53:31.165778}
+2025-10-18 14:53:31.166 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found 3 users
+2025-10-18 14:53:31.167 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found 1 users with first name: Charlie
+2025-10-18 14:53:31.168 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.impl.DatabaseUserRepository - Found 3 users created after: 2025-10-18T14:52:31.167605
+2025-10-18 14:53:31.168 [fi.sade25.daotask.Main.main()] INFO  f.s.d.r.impl.DatabaseUserRepository - Deleted user with ID: 1
+2025-10-18 14:53:31.169 [fi.sade25.daotask.Main.main()] DEBUG f.s.d.r.impl.DatabaseUserRepository - Total user count: 2
+2025-10-18 14:53:31.169 [fi.sade25.daotask.Main.main()] INFO  fi.sade25.daotask.Main - DatabaseUserRepository demonstration completed
+2025-10-18 14:53:31.169 [fi.sade25.daotask.Main.main()] INFO  fi.sade25.daotask.Main - Repository Pattern Demonstration completed
